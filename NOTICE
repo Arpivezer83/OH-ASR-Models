@@ -1,0 +1,4 @@
+OH-ASR-Models redistributes unmodified third-party speech recognition models.
+
+Vosk small models: Copyright Alpha Cephei Inc., licensed under the Apache License, Version 2.0 (see LICENSE).
+Source: https://alphacephei.com/vosk/models . Files are repacked from the upstream zip into tar.gz without changing their contents.

@@ -1,0 +1,71 @@
+{
+  "schema": "oh_asr_models_v1",
+  "engine": "vosk",
+  "runtime": "vosk-browser@0.0.8",
+  "license": "Apache-2.0",
+  "models": {
+    "it": {
+      "model": "vosk-model-small-it-0.22",
+      "file": "vosk/vosk-model-small-it-0.22.tar.gz",
+      "bytes": 49545268,
+      "sha256": "eb4d09a812f28fe408a14d43ca0f4d46f3b36ce25989077a6a22eb4dd1e654ce",
+      "source": "https://alphacephei.com/vosk/models/vosk-model-small-it-0.22.zip",
+      "upstream_zip_md5": "fbd8f9c72cbb8c3dfa3e4581bd3585f4",
+      "license": "Apache-2.0"
+    },
+    "en": {
+      "model": "vosk-model-small-en-us-0.15",
+      "file": "vosk/vosk-model-small-en-us-0.15.tar.gz",
+      "bytes": 41116709,
+      "sha256": "d5c00a935a32c91236897a978b48cbf44e5e00e11d2eb3cd24b4ea1f87f392e4",
+      "source": "https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip",
+      "upstream_zip_md5": "09ab50ccd62b674cbaa231b825f9c1cb",
+      "license": "Apache-2.0"
+    },
+    "de": {
+      "model": "vosk-model-small-de-0.15",
+      "file": "vosk/vosk-model-small-de-0.15.tar.gz",
+      "bytes": 46376368,
+      "sha256": "79220337980bf0477a35afbcc30b152f51573b6a13bd54e2ccbc206230b2b1ab",
+      "source": "https://alphacephei.com/vosk/models/vosk-model-small-de-0.15.zip",
+      "upstream_zip_md5": "4f21f92c0897b48287ef8839420608eb",
+      "license": "Apache-2.0"
+    },
+    "fr": {
+      "model": "vosk-model-small-fr-0.22",
+      "file": "vosk/vosk-model-small-fr-0.22.tar.gz",
+      "bytes": 42153879,
+      "sha256": "c93b8409f9e622644e995826097a6b3bf31f01a340b95deee297e8443d758d1b",
+      "source": "https://alphacephei.com/vosk/models/vosk-model-small-fr-0.22.zip",
+      "upstream_zip_md5": "8873b1234503f6edd55f54bfff31cf3e",
+      "license": "Apache-2.0"
+    },
+    "es": {
+      "model": "vosk-model-small-es-0.42",
+      "file": "vosk/vosk-model-small-es-0.42.tar.gz",
+      "bytes": 39748997,
+      "sha256": "523d7ed49995944dd177399ffd44bbefa9c12c229be876b71de6bd80786e9599",
+      "source": "https://alphacephei.com/vosk/models/vosk-model-small-es-0.42.zip",
+      "upstream_zip_md5": "2d5c94f9859a84881a0ef744738ebd31",
+      "license": "Apache-2.0"
+    },
+    "pl": {
+      "model": "vosk-model-small-pl-0.22",
+      "file": "vosk/vosk-model-small-pl-0.22.tar.gz",
+      "bytes": 52818762,
+      "sha256": "02773ef17a6eddc258ba2695ee8cb799b256a8c6347c84706efe64ebeff22fc3",
+      "source": "https://alphacephei.com/vosk/models/vosk-model-small-pl-0.22.zip",
+      "upstream_zip_md5": "91cbbd6231320467da672be31827b6ac",
+      "license": "Apache-2.0"
+    },
+    "ru": {
+      "model": "vosk-model-small-ru-0.22",
+      "file": "vosk/vosk-model-small-ru-0.22.tar.gz",
+      "bytes": 46105842,
+      "sha256": "ce97b90258998397b7ae9909238fd8345f9ab8f66c939306cb810aa2f561fdec",
+      "source": "https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip",
+      "upstream_zip_md5": "d1759dc83eb8fd87850129afbd9f4b7b",
+      "license": "Apache-2.0"
+    }
+  }
+}
